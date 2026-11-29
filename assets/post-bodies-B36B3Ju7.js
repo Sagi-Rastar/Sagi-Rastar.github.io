@@ -160,7 +160,7 @@ var e={"2023-11-20-随笔":`<h1>1 博客是拿来记的</h1>
 <p>之前了解到 github action、CI/CD 的时候想尝鲜就在拿 mkdocs 搭的技术笔记那边浅尝了一下 github 的羊毛，发现还蛮好用，移动端只要能推送 md 文件到仓库上之后就可以发布博客，自动化程度还是蛮高的，编译静态网站文件之类的操作也不用太耗时，直接薅 github 羊毛还挺合适。</p>
 <p>不过日常随笔这边有一个比较尴尬的点就是 hexo 新建一篇博客的时候还是得用 <code>hexo new 博客名称 </code> （靠）。</p>
 <p>其实好像通过 <code>hexo new</code> 这条指令新建的 md 文件也没有添加啥东西，就是自动生成的日期 meta 元素而已。后面可以考虑用 obsidian 的模板插件搞一个跨平台的写作环境。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/2024-11-01-%E9%9A%8F%E7%AC%94/58290dd2_image-20241101164054129.png" alt="58290dd2_image-20241101164054129.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/2024-11-01-%E9%9A%8F%E7%AC%94/58290dd2_image-20241101164054129.png" alt="58290dd2_image-20241101164054129.png" loading="lazy" decoding="async"></p>
 <blockquote>
 <p>这篇博客的 meta 信息</p>
 </blockquote>
@@ -205,7 +205,7 @@ var e={"2023-11-20-随笔":`<h1>1 博客是拿来记的</h1>
 <li><a href="https://github.com/chengpeiquan/learning-vue3">https://github.com/chengpeiquan/learning-vue3</a></li>
 </ol>
 `,FPGA电子钟课设设计过程:`<h1>1 前言</h1>
-<p>本次FPGA课设的题目需要三选二，内容都差不多，都是有关定时器的应用。其中我负责写第三题，以下是基础部分题目要求：<br><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/a934398a_image-20231116153820589.png" alt="a934398a_image-20231116153820589.png"><br><strong>主要就是三个功能：</strong></p>
+<p>本次FPGA课设的题目需要三选二，内容都差不多，都是有关定时器的应用。其中我负责写第三题，以下是基础部分题目要求：<br><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/a934398a_image-20231116153820589.png" alt="a934398a_image-20231116153820589.png" loading="lazy" decoding="async"><br><strong>主要就是三个功能：</strong></p>
 <ul>
 <li>正常计时</li>
 <li>以快速读分/时的方法校时</li>
@@ -244,10 +244,10 @@ var e={"2023-11-20-随笔":`<h1>1 博客是拿来记的</h1>
 </ul>
 <p><strong>下面是本次课设将会使用到的硬件外设记录：</strong></p>
 <ul>
-<li>按键<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/68b4669f_image-20231116155650753.png" alt="68b4669f_image-20231116155650753.png"></li>
-<li>数码管<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/1ee53472_image-20231116155620779.png" alt="1ee53472_image-20231116155620779.png"><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/080f0697_image-20231116155724788.png" alt="080f0697_image-20231116155724788.png"></li>
-<li>蜂鸣器<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/631473fe_image-20231116155813734.png" alt="631473fe_image-20231116155813734.png"></li>
-<li>外引调试引脚<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/d2faf987_image-20231116155901265.png" alt="d2faf987_image-20231116155901265.png"></li>
+<li>按键<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/68b4669f_image-20231116155650753.png" alt="68b4669f_image-20231116155650753.png" loading="lazy" decoding="async"></li>
+<li>数码管<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/1ee53472_image-20231116155620779.png" alt="1ee53472_image-20231116155620779.png" loading="lazy" decoding="async"><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/080f0697_image-20231116155724788.png" alt="080f0697_image-20231116155724788.png" loading="lazy" decoding="async"></li>
+<li>蜂鸣器<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/631473fe_image-20231116155813734.png" alt="631473fe_image-20231116155813734.png" loading="lazy" decoding="async"></li>
+<li>外引调试引脚<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/d2faf987_image-20231116155901265.png" alt="d2faf987_image-20231116155901265.png" loading="lazy" decoding="async"></li>
 </ul>
 <h2>2.2 基础部分模块设计过程</h2>
 <h3>2.2.1 分频器：</h3>
@@ -327,7 +327,7 @@ begin
 end bhv;
 </code></pre>
 <h4>2.2.1.2 实际测试波形</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/c2cd0a47_image-20231117162109699.png" alt="c2cd0a47_image-20231117162109699.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/c2cd0a47_image-20231117162109699.png" alt="c2cd0a47_image-20231117162109699.png" loading="lazy" decoding="async"></p>
 <p>根据实际测量波形可知，原始时钟经过分频产生了四种预期中的频率信号，成功验证代码。</p>
 <h3>2.2.2 计数器模块</h3>
 <p>用于实现正常时钟的计数器，本质为24/60进制计数器。</p>
@@ -387,7 +387,7 @@ begin
 end a;
 </code></pre>
 <h4>2.2.2.2 实际测试波形</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/6cb28633_image-20231117171919293.png" alt="6cb28633_image-20231117171919293.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/6cb28633_image-20231117171919293.png" alt="6cb28633_image-20231117171919293.png" loading="lazy" decoding="async"></p>
 <p>根据实际测量波形可知，以秒计时器为例，从图中可以看出模块输出为60进制加法器，成功验证代码。</p>
 <h3>2.2.3 校时模块</h3>
 <p>由题目可知，需要分配两个按键出来为分钟和小时位提供校时功能，也就是当按下按键之后，对应的计数器时钟源切换为频率较快的（10Hz）频率源，从而快速调整对应位的计数。因此可以编写二选一选择器以实现这个功能，由位选信号，也就是按键信号，来选择提供给计数器的时钟源。</p>
@@ -418,7 +418,7 @@ begin
 end behav;
 </code></pre>
 <h4>2.2.3.2 实际测试波形</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/11f85f44_image-20231117173417345.png" alt="11f85f44_image-20231117173417345.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/11f85f44_image-20231117173417345.png" alt="11f85f44_image-20231117173417345.png" loading="lazy" decoding="async"></p>
 <p>根据实际测量波形可知，以分计数器为例，正常情况下，时钟信号为来自秒计数器的进位信号，当按下按键的时候，时钟信号切换为10Hz，成功验证代码。</p>
 <h3>2.2.4 整点报时模块</h3>
 <p>检测到分达到59时，秒达到50、54、56、58时，向蜂鸣器输出500Hz的信号，检测分和秒都达到59的时候，向蜂鸣器输出1kHz的信号。</p>
@@ -451,8 +451,8 @@ begin
 end behav;
 </code></pre>
 <h4>2.2.4.2 实际测试波形</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/d36cb704_image-20231117174839213.png" alt="d36cb704_image-20231117174839213.png"><br><em>整秒500Hz报时</em></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/fdf28d06_image-20231117174931426.png" alt="fdf28d06_image-20231117174931426.png"><br><em>整点1kHz报时</em></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/d36cb704_image-20231117174839213.png" alt="d36cb704_image-20231117174839213.png" loading="lazy" decoding="async"><br><em>整秒500Hz报时</em></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/fdf28d06_image-20231117174931426.png" alt="fdf28d06_image-20231117174931426.png" loading="lazy" decoding="async"><br><em>整点1kHz报时</em></p>
 <p>根据实际测量波形可知，当分和秒计数器达到指定位置时，开始按照要求向蜂鸣器输出指定频率的信号，成功验证代码。</p>
 <h3>2.2.5 数码管显示模块</h3>
 <p>该模块 <code>seg_show.vhd</code> 包含有一个子模块 <code>seg_dsp.vhd</code> 其中 <code>seg_show.vhd</code> 负责进行扫描操作与输出电平信号给数码管的部分， <code>seg_dsp.vhd</code> 负责描述数据和实际数码管的对应关系，与告知 <code>seg_show.vhd</code> 当前时刻数码管的数据与位号的部分。</p>
@@ -615,7 +615,7 @@ begin
 end bhv;
 </code></pre>
 <h4>2.2.5.2 实际现象</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/0430aa04_image-20231117180301795.jpg" alt="0430aa04_image-20231117180301795.jpg"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/FPGA%E7%94%B5%E5%AD%90%E9%92%9F%E8%AF%BE%E8%AE%BE%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B/0430aa04_image-20231117180301795.jpg" alt="0430aa04_image-20231117180301795.jpg" loading="lazy" decoding="async"></p>
 <p>根据实际现象成功验证代码。</p>
 <h2>2.3 基础部分顶层设计</h2>
 <p>经过各个模块的编写与实际验证，在顶层文件部分便可以将模块例化，再按照事先设计的方式将各个模块连接起来，以下为顶层文件各个部分的具体设计记录。</p>
@@ -734,7 +734,7 @@ end process;
 `,STM32中的GPIO框图解析与软件配置:`<h1>1 【学习笔记】STM32中的GPIO框图解析与软件配置</h1>
 <h2>1.1 GPIO简介</h2>
 <p>GPIO全称为General-purpose I/O ports，一般译为“通用输入输出端口”，是STM32单片机中最基础的外设之一。
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/eea5898c_20230106182513.png" alt="eea5898c_20230106182513.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/eea5898c_20230106182513.png" alt="eea5898c_20230106182513.png" loading="lazy" decoding="async"></p>
 <blockquote>
 <p>STM32芯片架构简图 参考&lt;STM32库开发实战指南——基于野火MINI开发板&gt;</p>
 </blockquote>
@@ -745,7 +745,7 @@ end process;
 <p><code>输出功能</code>可以实现控制引脚输出高低电平，实现开关控制，也可以接入继电器# 【学习笔记】STM32中的GPIO框图解析与软件配置</p>
 <h2>1.2 GPIO简介</h2>
 <p>GPIO全称为General-purpose I/O ports，一般译为“通用输入输出端口”，是STM32单片机中最基础的外设之一。
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/eea5898c_20230106182513.png" alt="eea5898c_20230106182513.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/eea5898c_20230106182513.png" alt="eea5898c_20230106182513.png" loading="lazy" decoding="async"></p>
 <blockquote>
 <p>STM32芯片架构简图 参考&lt;STM32库开发实战指南——基于野火MINI开发板&gt;</p>
 </blockquote>
@@ -760,7 +760,7 @@ end process;
 <p>过一遍理解就可，有个印象</p>
 </blockquote>
 <h2>1.3 GPIO基本框图</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/768974d0_20230106151230.png" alt="768974d0_20230106151230.png">
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/768974d0_20230106151230.png" alt="768974d0_20230106151230.png" loading="lazy" decoding="async">
  虽然标注的有点花花绿绿（）但是大致上可以分为三个部分：</p>
 <ul>
 <li>紫色为引脚与外部设备连接的端口。 </li>
@@ -816,7 +816,7 @@ end process;
 <p>对bsp的个人理解：不同外设的控制代码。</p>
 </blockquote>
 <p>本次使用的开发板是<code>野火的F103-MINI 开发板</code>，下面是本次例程所涉及的硬件原理图：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/c93a6652_20230111150900.png" alt="c93a6652_20230111150900.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/c93a6652_20230111150900.png" alt="c93a6652_20230111150900.png" loading="lazy" decoding="async"></p>
 <p>如图所示容易看出，若将这两个GPIO引脚设置为低电平即可点亮LED。</p>
 <p>本次例程中关于引脚定义的宏：</p>
 <blockquote>
@@ -872,7 +872,7 @@ end process;
 <p><code>BSRR</code>和<code>ODR</code>在前文详解GPIO框图的输出模式时候提到过
  <code>BSRR</code>：置位/复位寄存器 GPIOx_BSRR，Bit Set/Reset Register
  <code>ODR</code>：输出数据寄存器GPIOx_ODR，Output Data Register
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/32373744_20230111155258.png" alt="32373744_20230111155258.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/32373744_20230111155258.png" alt="32373744_20230111155258.png" loading="lazy" decoding="async"></p>
 </blockquote>
 <blockquote>
 <p>由<code>输出数据寄存器GPIOx_ODR</code>开始，单片机可以对该寄存器修改值，从而给输出控制一个信号。
@@ -1026,7 +1026,7 @@ GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
 <p>过一遍理解就可，有个印象</p>
 </blockquote>
 <h2>1.6 GPIO基本框图</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/768974d0_20230106151230.png" alt="768974d0_20230106151230.png">
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/768974d0_20230106151230.png" alt="768974d0_20230106151230.png" loading="lazy" decoding="async">
  虽然标注的有点花花绿绿（）但是大致上可以分为三个部分：</p>
 <ul>
 <li>紫色为引脚与外部设备连接的端口。 </li>
@@ -1082,7 +1082,7 @@ GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
 <p>对bsp的个人理解：不同外设的控制代码。</p>
 </blockquote>
 <p>本次使用的开发板是<code>野火的F103-MINI 开发板</code>，下面是本次例程所涉及的硬件原理图：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/c93a6652_20230111150900.png" alt="c93a6652_20230111150900.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/c93a6652_20230111150900.png" alt="c93a6652_20230111150900.png" loading="lazy" decoding="async"></p>
 <p>如图所示容易看出，若将这两个GPIO引脚设置为低电平即可点亮LED。</p>
 <p>本次例程中关于引脚定义的宏：</p>
 <blockquote>
@@ -1138,7 +1138,7 @@ GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
 <p><code>BSRR</code>和<code>ODR</code>在前文详解GPIO框图的输出模式时候提到过
  <code>BSRR</code>：置位/复位寄存器 GPIOx_BSRR，Bit Set/Reset Register
  <code>ODR</code>：输出数据寄存器GPIOx_ODR，Output Data Register
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/32373744_20230111155258.png" alt="32373744_20230111155258.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E7%9A%84GPIO%E6%A1%86%E5%9B%BE%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%BD%AF%E4%BB%B6%E9%85%8D%E7%BD%AE/32373744_20230111155258.png" alt="32373744_20230111155258.png" loading="lazy" decoding="async"></p>
 </blockquote>
 <blockquote>
 <p>由<code>输出数据寄存器GPIOx_ODR</code>开始，单片机可以对该寄存器修改值，从而给输出控制一个信号。
@@ -1293,14 +1293,14 @@ GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
 <p>由于硬件与地址上的动态性（暂不展开），因此需要NVIC (Nested Vectored Interrupt Controller) 执行管理中断源与分配优先级两个工作，一般译为“嵌套中断向量控制器”。其中，中断源向NVIC输出的通道一般译为“中断通道”，需要注意的是一个中断源可能会占用多个中断通道，事实上中断源一般都占用多个中断通道。</p>
 <p>本文将主要记录外部中断中GPIO的原理与配置过程，作为学习笔记记录。</p>
 <h2>1.2 EXTI工作原理</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E9%80%9A%E8%BF%87EXTI%E9%85%8D%E7%BD%AE%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD%E4%BA%8B%E4%BB%B6/5a3302c0_rect234.png" alt="5a3302c0_rect234.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E9%80%9A%E8%BF%87EXTI%E9%85%8D%E7%BD%AE%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD%E4%BA%8B%E4%BB%B6/5a3302c0_rect234.png" alt="5a3302c0_rect234.png" loading="lazy" decoding="async"></p>
 <p>EXTI作为检测外部中断的中断源，对GPIO进行监测是其最主要的功能。EXTI在对GPIO的检测上一般有16个输入通道（注意这里是EXTI的输入通道而不是“中断通道”），但是GPIO每一个port口都有0-15总计16个pin，如果要检测所有的GPIO明显16个输入通道不够用。</p>
 <p>于是在STM32上需要用到AFIO这个“选择器”。具体的工作原理就是让相同的Pin口对应到同一条输入通道，例如<code>PX0 =&gt; EXTI0</code>,<code>PX1 =&gt;EXTI1</code>……以此类推，换句话说每个输入通道同时只能监测一个port口，这也就是为什么相同的pin口不能同时触发中断的原因。</p>
 <p>解决了监测所有GPIO口的问题之后，所有的输入信号便可以通过EXTI被处理。在EXTI中做的处理通俗来讲就是通过一些寄存器，配置触发方式以及选择响应是“中断”还是“事件”。</p>
 <p>在STM32中EXTI提供了一个新的响应，“事件”相对于软件上进入NVIC的“中断”而言有所不同，“事件”响应是硬件上的响应，事件响应是输出一个脉冲信号，以便用于与其他外设相互联动，例如触发ADC或DMA之类的。</p>
 <blockquote>
 <p>具体工作框图可以参考：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E9%80%9A%E8%BF%87EXTI%E9%85%8D%E7%BD%AE%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD%E4%BA%8B%E4%BB%B6/5864b2eb_20230105143832.png" alt="5864b2eb_20230105143832.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E9%80%9A%E8%BF%87EXTI%E9%85%8D%E7%BD%AE%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD%E4%BA%8B%E4%BB%B6/5864b2eb_20230105143832.png" alt="5864b2eb_20230105143832.png" loading="lazy" decoding="async"></p>
 </blockquote>
 <p>如上图所示，EXTI的输入通道经过“边沿检测”电路，此电路由两个寄存器控制，用于配置EXTI是<code>上升沿触发</code>还是<code>下降沿触发</code>或是<code>双边沿触发</code>。随后信号经过一个或门，此处或门的作用在于可以通过软件中断寄存器决定是否直接由软件触发中断。当或门的信号输出之后，分成<code>中断响应</code>和<code>事件响应</code>，两种响应都可以通过利用与门和“xx屏蔽寄存器”选择放行与否。</p>
 <p>其中关于ST公司对EXTI中断通道的精简有必要提一嘴（……）</p>
@@ -1313,7 +1313,7 @@ GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
 <p>本节例程参考野火的&lt;STM32 HAL库开发实战指南——F103系列&gt;。</p>
 </blockquote>
 <p>本次使用的开发板是<code>野火的F103-MINI 开发板</code>，下面是本次例程所涉及的硬件原理图：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E9%80%9A%E8%BF%87EXTI%E9%85%8D%E7%BD%AE%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD%E4%BA%8B%E4%BB%B6/4b30062d_20230111151132.png" alt="4b30062d_20230111151132.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/STM32%E4%B8%AD%E9%80%9A%E8%BF%87EXTI%E9%85%8D%E7%BD%AE%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD%E4%BA%8B%E4%BB%B6/4b30062d_20230111151132.png" alt="4b30062d_20230111151132.png" loading="lazy" decoding="async"></p>
 <hr>
 <p>下面是中断编程要点：</p>
 <ul>
@@ -1451,7 +1451,7 @@ void KEY2_IRQHandler(void)
 <p>Hexo 注入代码的方法：<em>编写注入代码，需要在博客的根目录下创建 <code>scripts</code> 文件夹，然后在里面任意命名创建一个 js 文件即可。</em></p>
 </blockquote>
 <p>主要的过程在这位大佬的博客里面叙述的非常详细，此处就不重造轮子，重点记录一下后面添加图片以及站点显示的一些文本如何对应源代码设置：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/hexo-fluid%E4%B8%BB%E9%A2%98%E6%B7%BB%E5%8A%A0%E5%9B%BE%E9%9B%86%E7%80%91%E5%B8%83%E6%B5%81%E5%8A%9F%E8%83%BD/755a6108_image-20231111164045874.png" alt="755a6108_image-20231111164045874.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/hexo-fluid%E4%B8%BB%E9%A2%98%E6%B7%BB%E5%8A%A0%E5%9B%BE%E9%9B%86%E7%80%91%E5%B8%83%E6%B5%81%E5%8A%9F%E8%83%BD/755a6108_image-20231111164045874.png" alt="755a6108_image-20231111164045874.png" loading="lazy" decoding="async"></p>
 <ol>
 <li>导航栏的显示，考虑多语言修改</li>
 </ol>
@@ -1481,7 +1481,7 @@ date: 2023-11-11 15:59:01
 layout: pic
 ---
 </code></pre>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/hexo-fluid%E4%B8%BB%E9%A2%98%E6%B7%BB%E5%8A%A0%E5%9B%BE%E9%9B%86%E7%80%91%E5%B8%83%E6%B5%81%E5%8A%9F%E8%83%BD/532710b4_image-20231111165046333.png" alt="532710b4_image-20231111165046333.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/hexo-fluid%E4%B8%BB%E9%A2%98%E6%B7%BB%E5%8A%A0%E5%9B%BE%E9%9B%86%E7%80%91%E5%B8%83%E6%B5%81%E5%8A%9F%E8%83%BD/532710b4_image-20231111165046333.png" alt="532710b4_image-20231111165046333.png" loading="lazy" decoding="async"></p>
 <ol>
 <li>图集分类 </li>
 <li>图片名称都是本地路径下的文件夹与文件名</li>
@@ -1508,9 +1508,9 @@ layout: pic
 </ul>
 <p>考试题型：选填 + 客观题，客观题为给出一个场景，利用所学传感器给出测量方案。</p>
 <h1>2 【第一章】概述部分</h1>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/ad741115_image-20231208101940636.png" alt="ad741115_image-20231208101940636.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/ad741115_image-20231208101940636.png" alt="ad741115_image-20231208101940636.png" loading="lazy" decoding="async"></p>
 <p>这张图会贯穿后面所有具体的传感器章节，举例如下【第四章】：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/29c8a7cf_image-20231208102126356.png" alt="29c8a7cf_image-20231208102126356.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/29c8a7cf_image-20231208102126356.png" alt="29c8a7cf_image-20231208102126356.png" loading="lazy" decoding="async"></p>
 <h2>2.1 传感器的定义</h2>
 <blockquote>
 <p>能感受被测量并按照一定的规律转换成可用输出信号的器件或装置，通常由敏感元件和转换元件组成。</p>
@@ -1528,7 +1528,7 @@ layout: pic
 \\gamma_\\mathrm{L}=\\frac{\\Delta\\mathrm{L}<em>\\mathrm{max}}{Y</em>\\mathrm{FS}}\\times100%
 $$</p>
 <p>其中：\${\\Delta\\mathrm{L}<em>\\mathrm{max}}$ 为最大偏差，\${Y</em>\\mathrm{FS}}$ 为输出的满量程值（Full Scale）</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/826dd2f6_image-20231208104449219.png" alt="826dd2f6_image-20231208104449219.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/826dd2f6_image-20231208104449219.png" alt="826dd2f6_image-20231208104449219.png" loading="lazy" decoding="async"></p>
 <p><strong>灵敏度（Sensitivity）</strong> 稳态情况下输出变化量比上输入变化量（某点斜率），平均灵敏度为拟合直线的斜率
  <strong>迟滞（Hysteresis）</strong> 又叫回程误差，就是正反行程中曲线不一致，其指标与线性度指标类似，不做赘述
  <strong>重复性（Repeatability）</strong> 多次测试中曲线的一致程度，指标也类似，不做赘述
@@ -1545,24 +1545,24 @@ $$</p>
 <p>$$
 y=\\frac{b_0}{a_0}x
 $$</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3c345dd8_image-20231208110802500.png" alt="3c345dd8_image-20231208110802500.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3c345dd8_image-20231208110802500.png" alt="3c345dd8_image-20231208110802500.png" loading="lazy" decoding="async"></p>
 <h4>3.2.1.2 一阶</h4>
 <p>$$
 \\frac{a_1}{a_0}\\frac{dy(t)}{dt}+y(t)=\\frac{b_0}{a_0}x(t)
 $$</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/91baaaa4_image-20231208110729842.png" alt="91baaaa4_image-20231208110729842.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8e556c7b_image-20231208110833864.png" alt="8e556c7b_image-20231208110833864.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/258a2286_image-20231208110940384.png" alt="258a2286_image-20231208110940384.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/91baaaa4_image-20231208110729842.png" alt="91baaaa4_image-20231208110729842.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8e556c7b_image-20231208110833864.png" alt="8e556c7b_image-20231208110833864.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/258a2286_image-20231208110940384.png" alt="258a2286_image-20231208110940384.png" loading="lazy" decoding="async"></p>
 <h4>3.2.1.3 二阶</h4>
 <p>$$
 \\frac{a_2}{a_0}\\frac{d^2y(t)}{dt^2}+\\frac{a_1}{a_0}\\frac{dy(t)}{dt}+y(t)=\\frac{b_0}{a_0}x(t)
 $$</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2e2f513c_image-20231208111045175.png" alt="2e2f513c_image-20231208111045175.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/60041163_image-20231208111049836.png" alt="60041163_image-20231208111049836.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/070f19c8_image-20231208111139273.png" alt="070f19c8_image-20231208111139273.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/70f46cbc_image-20231208111150694.png" alt="70f46cbc_image-20231208111150694.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2e2f513c_image-20231208111045175.png" alt="2e2f513c_image-20231208111045175.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/60041163_image-20231208111049836.png" alt="60041163_image-20231208111049836.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/070f19c8_image-20231208111139273.png" alt="070f19c8_image-20231208111139273.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/70f46cbc_image-20231208111150694.png" alt="70f46cbc_image-20231208111150694.png" loading="lazy" decoding="async"></p>
 <h4>3.2.1.4 动态参数的选择</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9d4eea2b_image-20231208111601692.png" alt="9d4eea2b_image-20231208111601692.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9d4eea2b_image-20231208111601692.png" alt="9d4eea2b_image-20231208111601692.png" loading="lazy" decoding="async"></p>
 <h2>3.3 作业</h2>
 <p>一阶系统的一般表达式为：</p>
 <p>$$
@@ -1581,7 +1581,7 @@ $$</p>
 <h1>4 【第三章】电阻式传感器</h1>
 <h2>4.1 工作原理</h2>
 <p>❗
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/73e80db1_image-20231208153027303.png" alt="73e80db1_image-20231208153027303.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/73e80db1_image-20231208153027303.png" alt="73e80db1_image-20231208153027303.png" loading="lazy" decoding="async"></p>
 <h3>4.1.1 应变与应力</h3>
 <p><strong>（轴向）应变 $\\varepsilon$</strong> 指的是轴向形变比上原先长度轴向应变和径向应变的关系如下：</p>
 <p>$$
@@ -1596,14 +1596,14 @@ $$</p>
 $$</p>
 <p>其中：$\\rho$ 为电阻率</p>
 <p>应变效应与压阻效应：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/fc191ff7_image-20231208115632989.png" alt="fc191ff7_image-20231208115632989.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3a0dc2e1_image-20231208115814816.png" alt="3a0dc2e1_image-20231208115814816.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/fc191ff7_image-20231208115632989.png" alt="fc191ff7_image-20231208115632989.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3a0dc2e1_image-20231208115814816.png" alt="3a0dc2e1_image-20231208115814816.png" loading="lazy" decoding="async"></p>
 <blockquote>
 <p>压阻效应：半导体电阻应变片的工作原理，单晶半导体材料沿某一轴向受到外力作用时，其电阻率发生变化的现象</p>
 </blockquote>
 <h2>4.2 测量电路</h2>
 <h3>4.2.1 直流电桥</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/1853a9a6_image-20231208152124643.png" alt="1853a9a6_image-20231208152124643.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/1853a9a6_image-20231208152124643.png" alt="1853a9a6_image-20231208152124643.png" loading="lazy" decoding="async"></p>
 <p>相邻两电阻的比值相等，$R_L$ 视作开路，则输出电压 $U_o$ 为 0；若相邻电阻的比值设作 $n$ ，则有：</p>
 <p>$$
 U_{o}=E\\frac{n}{\\left(1+n\\right)^{2}}\\cdot\\frac{\\Delta R_{1}}{R_{1}}
@@ -1627,14 +1627,14 @@ $$</p>
 $$</p>
 <p>非线性误差改进方法有二：</p>
 <p><strong>半桥差动：</strong> 将 $R_1$ 和 $R_2$ 都作为可变电阻：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b20553fd_image-20231208152912024.png" alt="b20553fd_image-20231208152912024.png">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b20553fd_image-20231208152912024.png" alt="b20553fd_image-20231208152912024.png" loading="lazy" decoding="async">
  ❗灵敏度为单臂的两倍：</p>
 <p>$$
 K_{\\mathrm{U}}=\\frac{E}{2} \\tag{半桥差动灵敏度}
 $$</p>
 <p>❗没有非线性误差</p>
 <p><strong>全桥差动：</strong> 四个电阻都作为可变电阻：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/59e2f9a8_image-20231208152957762.png" alt="59e2f9a8_image-20231208152957762.png">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/59e2f9a8_image-20231208152957762.png" alt="59e2f9a8_image-20231208152957762.png" loading="lazy" decoding="async">
  ❗灵敏度为单臂的四倍：</p>
 <p>$$
 K_{\\mathrm{U}}={E}\\tag{全桥差动灵敏度}
@@ -1650,8 +1650,8 @@ $$</p>
 $$</p>
 </blockquote>
 <h2>5.1 变磁阻电感式传感器</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/04c8e431_image-20231208162410963.png" alt="04c8e431_image-20231208162410963.png"></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c13b7d11_image-20231208162438686.png" alt="c13b7d11_image-20231208162438686.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/04c8e431_image-20231208162410963.png" alt="04c8e431_image-20231208162410963.png" loading="lazy" decoding="async"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c13b7d11_image-20231208162438686.png" alt="c13b7d11_image-20231208162438686.png" loading="lazy" decoding="async"></p>
 <h3>5.1.1 磁阻</h3>
 <p>❗仿照电阻的定义，磁阻有以下定义式：</p>
 <p>$$
@@ -1664,42 +1664,42 @@ L=\\frac\\psi i=\\frac{N\\phi}i=\\frac{N^2}{R_m}
 $$</p>
 <h3>5.1.2 工作原理</h3>
 <p>❗<strong>变气隙厚度式自感传感器：</strong></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f69501b2_image-20231208160831054.png" alt="f69501b2_image-20231208160831054.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f69501b2_image-20231208160831054.png" alt="f69501b2_image-20231208160831054.png" loading="lazy" decoding="async"></p>
 <p>当衔铁上下移动的时候，灵敏度有以下关系：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/28f6fd6b_image-20231208161225187.png" alt="28f6fd6b_image-20231208161225187.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/28f6fd6b_image-20231208161225187.png" alt="28f6fd6b_image-20231208161225187.png" loading="lazy" decoding="async"></p>
 <p>非线性误差有:
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/4219190b_image-20231208161253085.png" alt="4219190b_image-20231208161253085.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/4219190b_image-20231208161253085.png" alt="4219190b_image-20231208161253085.png" loading="lazy" decoding="async"></p>
 <p>改进方法：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/bae63f2a_image-20231208162002612.png" alt="bae63f2a_image-20231208162002612.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/bae63f2a_image-20231208162002612.png" alt="bae63f2a_image-20231208162002612.png" loading="lazy" decoding="async"></p>
 <p><strong>螺线管式自感传感器：</strong></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f921583b_image-20231208163540193.png" alt="f921583b_image-20231208163540193.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f921583b_image-20231208163540193.png" alt="f921583b_image-20231208163540193.png" loading="lazy" decoding="async"></p>
 <h3>5.1.3 测量电路</h3>
 <h4>5.1.3.1 交流电桥</h4>
 <p><strong>差动自感式交流电桥：</strong></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/16e5f57d_image-20231208162231040.png" alt="16e5f57d_image-20231208162231040.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/16e5f57d_image-20231208162231040.png" alt="16e5f57d_image-20231208162231040.png" loading="lazy" decoding="async"></p>
 <p><strong>变压器式交流电桥：</strong></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/040e5678_image-20231208162330985.png" alt="040e5678_image-20231208162330985.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/040e5678_image-20231208162330985.png" alt="040e5678_image-20231208162330985.png" loading="lazy" decoding="async"></p>
 <p>输出电压的计算公式都是一样的。</p>
 <h2>5.2 差动变压器电感式传感器</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/bb811276_image-20231208163337878.png" alt="bb811276_image-20231208163337878.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/bb811276_image-20231208163337878.png" alt="bb811276_image-20231208163337878.png" loading="lazy" decoding="async"></p>
 <h3>5.2.1 工作原理</h3>
 <p>❗两个二次绕组反向串接，以差动方式输出</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/546115d4_image-20231208163211122.png" alt="546115d4_image-20231208163211122.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/546115d4_image-20231208163211122.png" alt="546115d4_image-20231208163211122.png" loading="lazy" decoding="async"></p>
 <blockquote>
-<p>与上一节的对比：<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8114e278_image-20231208163727453.png" alt="8114e278_image-20231208163727453.png"></p>
+<p>与上一节的对比：<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8114e278_image-20231208163727453.png" alt="8114e278_image-20231208163727453.png" loading="lazy" decoding="async"></p>
 </blockquote>
 <h3>5.2.2 测量电路</h3>
 <p>输出为电压，直接测就完了，无非就加一个放大器</p>
 <h2>5.3 电涡流电感式传感器</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/154dfb16_image-20231208164013282.png" alt="154dfb16_image-20231208164013282.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/154dfb16_image-20231208164013282.png" alt="154dfb16_image-20231208164013282.png" loading="lazy" decoding="async"></p>
 <h3>5.3.1 工作原理</h3>
 <p><strong>电涡流效应：</strong> 感生电流的磁通总是力图阻碍引起感生电流的磁通变化，此磁场会反作用于原磁场，电涡流的产生导致励磁线圈的电感、品质因数、阻抗等参数发生变化。
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f3578e48_image-20231208164143126.png" alt="f3578e48_image-20231208164143126.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f3578e48_image-20231208164143126.png" alt="f3578e48_image-20231208164143126.png" loading="lazy" decoding="async"></p>
 <h3>5.3.2 测量电路</h3>
 <p>输出的是阻抗，直接用前述的交流电桥即可</p>
 <h1>6 【第五章】电容式传感器</h1>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2fee644c_image-20231208170214201.png" alt="2fee644c_image-20231208170214201.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b93ca9ca_image-20231208171604592.png" alt="b93ca9ca_image-20231208171604592.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2fee644c_image-20231208170214201.png" alt="2fee644c_image-20231208170214201.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b93ca9ca_image-20231208171604592.png" alt="b93ca9ca_image-20231208171604592.png" loading="lazy" decoding="async"></p>
 <h2>6.1 工作原理</h2>
 <p><strong>电容定义：</strong></p>
 <p>$$
@@ -1715,10 +1715,10 @@ $$</p>
 {K}=\\frac{\\frac{\\Delta C}{C_0}}{\\Delta\\delta}\\approx{\\frac2{\\delta_0}}
 $$</p>
 <h2>6.2 额外的两种测量电路</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/987bd369_image-20231208171540172.png" alt="987bd369_image-20231208171540172.png"></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b06e287f_image-20231208171545595.png" alt="b06e287f_image-20231208171545595.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/987bd369_image-20231208171540172.png" alt="987bd369_image-20231208171540172.png" loading="lazy" decoding="async"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b06e287f_image-20231208171545595.png" alt="b06e287f_image-20231208171545595.png" loading="lazy" decoding="async"></p>
 <h1>7 【第六章】压电式传感器</h1>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/7c3f23a4_image-20231212155504641.png" alt="7c3f23a4_image-20231212155504641.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/7c3f23a4_image-20231212155504641.png" alt="7c3f23a4_image-20231212155504641.png" loading="lazy" decoding="async"></p>
 <h2>7.1 工作原理</h2>
 <p>基于正逆压电效应：</p>
 <ul>
@@ -1731,18 +1731,18 @@ $$</p>
 <li>陶瓷 锆钛酸铅 </li>
 <li>半导体硫化锌</li>
 </ul>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a5557c36_image-20231212155411008.png" alt="a5557c36_image-20231212155411008.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/ddff8399_image-20231212155556154.png" alt="ddff8399_image-20231212155556154.png"></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/96eb0afd_image-20231212155450614.png" alt="96eb0afd_image-20231212155450614.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a5557c36_image-20231212155411008.png" alt="a5557c36_image-20231212155411008.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/ddff8399_image-20231212155556154.png" alt="ddff8399_image-20231212155556154.png" loading="lazy" decoding="async"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/96eb0afd_image-20231212155450614.png" alt="96eb0afd_image-20231212155450614.png" loading="lazy" decoding="async"></p>
 <h2>7.2 测量电路</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2a662e37_image-20231212155539576.png" alt="2a662e37_image-20231212155539576.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2a662e37_image-20231212155539576.png" alt="2a662e37_image-20231212155539576.png" loading="lazy" decoding="async"></p>
 <h2>7.3 典型应用</h2>
 <p>超声波：发送：使用了逆压电效应（外加电场产生振动发出超声波）接收：使用了正压电效应（接收机械振动波，进行电气输出）
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/87c84cfd_image-20231212160021281.png" alt="87c84cfd_image-20231212160021281.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/87c84cfd_image-20231212160021281.png" alt="87c84cfd_image-20231212160021281.png" loading="lazy" decoding="async"></p>
 <h1>8 【第七章】磁敏式传感器</h1>
 <h2>8.1 磁电感应式传感器</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8628f2ec_image-20231212160254352.png" alt="8628f2ec_image-20231212160254352.png"></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/47b27733_image-20231212160409096.png" alt="47b27733_image-20231212160409096.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8628f2ec_image-20231212160254352.png" alt="8628f2ec_image-20231212160254352.png" loading="lazy" decoding="async"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/47b27733_image-20231212160409096.png" alt="47b27733_image-20231212160409096.png" loading="lazy" decoding="async"></p>
 <h2>8.2 霍尔式传感器</h2>
 <blockquote>
 <p>霍尔效应：半导体或金属薄片置于磁场中，当有电流流过时，在垂直于磁场和电流的方向上会产生电动势。</p>
@@ -1752,31 +1752,31 @@ $$</p>
 <blockquote>
 <p>热电效应：两种不同材质的导体 A&amp;B 首尾焊接，两个焊接点有温差时，便产生热电流测量端：焊接一起的两个导体显示端：冷端</p>
 </blockquote>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/665a75c2_image-20231212161053810.png" alt="665a75c2_image-20231212161053810.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/665a75c2_image-20231212161053810.png" alt="665a75c2_image-20231212161053810.png" loading="lazy" decoding="async"></p>
 <p>$$
 E_{AB}(T,T_{0})={E_{AB}(T)-E_{AB}(T_{0})+E_{B}(T,T_{0})-E_{A}(T,T_{0})}
 $$</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/98d5cc16_image-20231212161147661.png" alt="98d5cc16_image-20231212161147661.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/98d5cc16_image-20231212161147661.png" alt="98d5cc16_image-20231212161147661.png" loading="lazy" decoding="async"></p>
 <p>$$
 E_{AB}(T,T_0)\\approx{E_{AB}(T)-E_{AB}(T_0)}
 $$</p>
 <p>分度表：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/721c2cc1_image-20231212161328808.png" alt="721c2cc1_image-20231212161328808.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/721c2cc1_image-20231212161328808.png" alt="721c2cc1_image-20231212161328808.png" loading="lazy" decoding="async"></p>
 <blockquote>
 <p>中间导体定律在热电偶测温回路内接入中间导体（第三种导体），只要第三种导体的两端温度相同，对回路的总热电势没有影响。</p>
 </blockquote>
 <blockquote>
 <p>中间温度定律热电偶回路的两接点（温度为 T、T 0）间的热电势，等于热电偶在 T、Tn 时的热电势与在 Tn、T 0 时的热电势的代数和。
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/546f5983_image-20231212161457745.png" alt="546f5983_image-20231212161457745.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/546f5983_image-20231212161457745.png" alt="546f5983_image-20231212161457745.png" loading="lazy" decoding="async"></p>
 </blockquote>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c84c396e_image-20231212161511228.png" alt="c84c396e_image-20231212161511228.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c84c396e_image-20231212161511228.png" alt="c84c396e_image-20231212161511228.png" loading="lazy" decoding="async"></p>
 <h2>9.2 热电阻</h2>
 <p>测量电路：二线制：短距离测量，低精度
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9af84962_image-20231212161551902.png" alt="9af84962_image-20231212161551902.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9af84962_image-20231212161551902.png" alt="9af84962_image-20231212161551902.png" loading="lazy" decoding="async"></p>
 <p>三线制，远距离工业测量，一般精度
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/0ff81cb6_image-20231212161618921.png" alt="0ff81cb6_image-20231212161618921.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/0ff81cb6_image-20231212161618921.png" alt="0ff81cb6_image-20231212161618921.png" loading="lazy" decoding="async"></p>
 <p>四线制，实验室测量，高精度
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f2fe4d85_image-20231212161636934.png" alt="f2fe4d85_image-20231212161636934.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f2fe4d85_image-20231212161636934.png" alt="f2fe4d85_image-20231212161636934.png" loading="lazy" decoding="async"></p>
 <h2>9.3 热敏电阻</h2>
 <p>电阻值随温度显著变化，灵敏度高出热电阻 1~2 个数量级。</p>
 <h2>9.4 热释电</h2>
@@ -1786,7 +1786,7 @@ $$</p>
 <p>热释电型传感器：</p>
 <p>当红外辐射照射到已经极化的铁电体薄片表面上时引起薄片温度升高，使其极化强度降低，表面电荷减少，这相当于释放一部分电荷，所以叫做热释电型传感器。</p>
 <p>如果将负载电阻与铁电体薄片相连，则负载电阻上便产生一个电信号输出。输出信号的强弱取决于薄片温度变化的快慢，从而反映出入射的红外辐射的强弱，热释电型红外传感器的电压响应率正比于入射光辐射率变化的速率。当铁电体薄片的温度达到平衡值时，表面电荷达到平衡浓度，不再释放电荷，将无输出信号。因此，热释电型传感器用于测量动态信号。
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/cb155e34_image-20231212162131083.png" alt="cb155e34_image-20231212162131083.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/cb155e34_image-20231212162131083.png" alt="cb155e34_image-20231212162131083.png" loading="lazy" decoding="async"></p>
 <h1>10 作业</h1>
 `,关于我使用obsidian加hexo部署个人博客的过程:`<h1>1 前言</h1>
 <p>从很早之前就一直希望搭建一个属于自己的博客。不管是折腾各种有趣项目还是在看完了那些精彩的文学作品，总觉得没有留下一点什么，实在是可惜。发空间或者朋友圈这样的形式，实在不足以记录当时的心情，向有文章区的社交网站投稿文章，又显得不大合适。</p>
@@ -1897,12 +1897,12 @@ hexo s      # 本地启动
 </blockquote>
 <p>设置完成之后obsidian的相关设置应该长这样：</p>
 <ul>
-<li>设置 - 第三方插件设置 - Custom Attachment Location <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/88781f3a_image-20231110115126650.png" alt="88781f3a_image-20231110115126650.png"> </li>
-<li>设置 - 文件与链接 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/d19bb655_image-20231110115305759.png" alt="d19bb655_image-20231110115305759.png"></li>
+<li>设置 - 第三方插件设置 - Custom Attachment Location <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/88781f3a_image-20231110115126650.png" alt="88781f3a_image-20231110115126650.png" loading="lazy" decoding="async"> </li>
+<li>设置 - 文件与链接 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/d19bb655_image-20231110115305759.png" alt="d19bb655_image-20231110115305759.png" loading="lazy" decoding="async"></li>
 </ul>
 <p>这样设置完了之后，在后面用obsidian编写博客直接粘贴图片到编辑区后，就会在与当前笔记同级的同名子文件夹中保存图片，并且在正文中插入后面Hexo那边也可以识别的markdown图片链接，效果如下：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/87305750_image-20231110115759893.png" alt="87305750_image-20231110115759893.png"></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/7d017255_image-20231110115742882.png" alt="7d017255_image-20231110115742882.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/87305750_image-20231110115759893.png" alt="87305750_image-20231110115759893.png" loading="lazy" decoding="async"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BD%BF%E7%94%A8obsidian%E5%8A%A0hexo%E9%83%A8%E7%BD%B2%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E7%9A%84%E8%BF%87%E7%A8%8B/7d017255_image-20231110115742882.png" alt="7d017255_image-20231110115742882.png" loading="lazy" decoding="async"></p>
 <h5>3.1.1.4.2 Hexo端设置</h5>
 <p>修改 <code>_config.yml</code> 文件中的这个选项，这样可以生成一个同名的资源目录，用于存放同名文章使用的资产。</p>
 <pre><code class="language-yml">post_asset_folder: true
@@ -1976,7 +1976,7 @@ hexo s
 </blockquote>
 <h1>2 音乐剧！不是！歌剧！</h1>
 <p>当我们提到音乐剧，也许大家脑海中的刻板印象是一座富丽堂皇的剧院，身着正装的贵族一样的绅士小姐们缓缓就座，然后在几个小时的美声中享受灵魂的洗礼，最后各自离场……</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/b2a501c6_677a22d1-9506-4475-815d-1b2931998a39.webp" alt="b2a501c6_677a22d1-9506-4475-815d-1b2931998a39.webp"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/b2a501c6_677a22d1-9506-4475-815d-1b2931998a39.webp" alt="b2a501c6_677a22d1-9506-4475-815d-1b2931998a39.webp" loading="lazy" decoding="async"></p>
 <p>网图，米兰斯卡拉歌剧院内景。</p>
 <p>事实上，唱腔用美声唱、音乐风格一般偏向古典的、一部剧下来没有什么边唱边跳的部分……等等的这些特点都是歌剧的特点。</p>
 <p>文字去形容音乐风格似乎略显得苍白，要不先来两首歌听听！</p>
@@ -1993,27 +1993,27 @@ hexo s
 </ul>
 <h1>3 音乐剧只有一种音乐种类？</h1>
 <p>正好相反！音乐种类的多元性恰恰是音乐剧的一大特点，有时甚至一部音乐剧中有数种曲风。事实上，从音乐剧起初开始发展的时候，很多剧就是对当下流行音乐风格的巧妙化用。我们刚刚听的《Guns and Ships》便是融合了说唱的曲目。事实上，《汉密尔顿？是第一个将说唱元素融入音乐剧的作品（见图一）。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/077099b6_5bf7e25b-9b80-4527-bf5a-bb8be7d0d149.webp" alt="077099b6_5bf7e25b-9b80-4527-bf5a-bb8be7d0d149.webp"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/077099b6_5bf7e25b-9b80-4527-bf5a-bb8be7d0d149.webp" alt="077099b6_5bf7e25b-9b80-4527-bf5a-bb8be7d0d149.webp" loading="lazy" decoding="async"></p>
 <p>图一：白宫诵读晚会邀请汉密尔顿作者表演，林巨巨说</p>
 <p>像《Rent》（吉屋出租，图二）这部剧中音乐元素的多元性更是被表现的淋漓尽致，在这部歌颂波西米亚精神的作品中音乐风格甚至涵盖了摇滚乐、福音歌、蓝调、歌剧、爵士一众风格。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/f803bdd7_3b1178bb-e754-450c-8c81-b8f6af8a8ebe.webp" alt="f803bdd7_3b1178bb-e754-450c-8c81-b8f6af8a8ebe.webp"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/f803bdd7_3b1178bb-e754-450c-8c81-b8f6af8a8ebe.webp" alt="f803bdd7_3b1178bb-e754-450c-8c81-b8f6af8a8ebe.webp" loading="lazy" decoding="async"></p>
 <p>图二：戏剧性而富有对比的构图</p>
 <p>就算是以说唱音乐为主的汉密尔顿中，曲风在《What’d I Miss》中Jefferson出场时也会突变，变成Jazz。（为了不剧透咱就不说为啥了哈哈哈哈哈，图三）</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/6145bcb4_a5e60540-a141-4787-bf0c-31eaaa90e673.webp" alt="6145bcb4_a5e60540-a141-4787-bf0c-31eaaa90e673.webp"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/6145bcb4_a5e60540-a141-4787-bf0c-31eaaa90e673.webp" alt="6145bcb4_a5e60540-a141-4787-bf0c-31eaaa90e673.webp" loading="lazy" decoding="async"></p>
 <p>图三：紫衣服的是Jefferson，看过剧之后会发现他非常可爱</p>
 <p>让我再举一个例子，在《来自远方》（Come from Away，图四）中的音乐风格极具地域风情，有兴趣可以听这两首：《Welcome To the Rock》（开场曲），《In the Bar / Heave Away》（酒馆大聚会）</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/641684ea_82386f38-7395-4a4f-872a-5e694e9e7f82.webp" alt="641684ea_82386f38-7395-4a4f-872a-5e694e9e7f82.webp"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/641684ea_82386f38-7395-4a4f-872a-5e694e9e7f82.webp" alt="641684ea_82386f38-7395-4a4f-872a-5e694e9e7f82.webp" loading="lazy" decoding="async"></p>
 <p>图四：富有地方特色且温暖的小镇</p>
 <p>音乐剧吸引到我的一个最精妙的地方实际上也是音乐种类的多元性。</p>
 <p>在享受不同的音乐风格的同时我们也在目睹音乐风格是如何和故事融合在一起，从而形成一个叙述整体。而这种独特而又富有魅力的叙述系统不仅仅为我们提供了听感上的愉悦，其中融合的故事又是另外一种全新的审美体验。故事的文学性丰富并充实了音乐，反过来，音乐的感染性渲染了故事，调动了我们情绪，使得这一个个富有特色的故事能够更加生动的展现在我们面前！</p>
 <p>音乐和故事相互交融，这真的是一种非常有趣的体验！（图五，That’s true←汉密尔顿梗)</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/44d29b2e_60ce6fd9-1c5e-4b1e-8aba-dada5ce335a5.webp" alt="44d29b2e_60ce6fd9-1c5e-4b1e-8aba-dada5ce335a5.webp"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/44d29b2e_60ce6fd9-1c5e-4b1e-8aba-dada5ce335a5.webp" alt="44d29b2e_60ce6fd9-1c5e-4b1e-8aba-dada5ce335a5.webp" loading="lazy" decoding="async"></p>
 <p>图五：汉密尔顿作者的表情包，同时也是本剧原卡司中的男主</p>
 <h1>4 音乐剧只有“音乐”和“剧情”？舞台编排也很精彩！</h1>
 <p>如果说这个艺术系统在音乐和剧情的融合上已经带给我们听觉和感觉上的双重享受，那么相比若我们为这个系统再提供一个巧妙的舞台，那么他一定会更加的美妙！</p>
 <p>音乐剧中的最后一个字“剧”决定了他演出的性质。如果说音乐和故事是前两个我们能够欣赏的点，那么舞台编排就是第三个更加富有细节的欣赏点。</p>
 <p>音乐剧的舞台一般不会太大（见图六），当舞台不太大的时候，根据故事前进的进度，场景往往也会变化。在有限的场景中并且不破坏顺畅演出的条件下，如何简单变换场景，如何变换演员动作，甚至搭配好音乐和故事。而这也是常是一部音乐剧非常巧妙的地方。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/80cb9647_5ed769b6-1847-4fe2-bfa2-3c3555c7ab51.webp" alt="80cb9647_5ed769b6-1847-4fe2-bfa2-3c3555c7ab51.webp"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E5%BD%93%E9%9F%B3%E4%B9%90%E9%81%87%E8%A7%81%E6%95%85%E4%BA%8B%E4%B8%80%E8%B5%B7%E8%B5%B0%E4%B8%8A%E8%88%9E%E5%8F%B0/80cb9647_5ed769b6-1847-4fe2-bfa2-3c3555c7ab51.webp" alt="80cb9647_5ed769b6-1847-4fe2-bfa2-3c3555c7ab51.webp" loading="lazy" decoding="async"></p>
 <p>图六：来自远方（Come from Away）百老汇舞台</p>
 <p>冷冰的文字可能不太能描述灵动的舞台，那么下面的这一个例子一定能让大家感受到舞台编排的巧妙之处！</p>
 <p>以防万一，如果有朋友觉得舞台变化涉及剧透的话在这里可以先略过gif演示，自行观看《来自远方》后再继续阅读！（这也是笔者推荐的方式！）</p>
@@ -2048,7 +2048,7 @@ hexo s
 </ul>
 <h2>1.3 TCP回环实验测试</h2>
 <h3>1.3.1 实验效果</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A/919d1c11_Pasted_image_20231029154045.png" alt="919d1c11_Pasted_image_20231029154045.png"><br>如上图所示，左侧为 <code>tcp_client</code> 端，右侧为 <code>tcp_server</code> 端，对应为各自所运行的终端。</p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A/919d1c11_Pasted_image_20231029154045.png" alt="919d1c11_Pasted_image_20231029154045.png" loading="lazy" decoding="async"><br>如上图所示，左侧为 <code>tcp_client</code> 端，右侧为 <code>tcp_server</code> 端，对应为各自所运行的终端。</p>
 <ul>
 <li>先运行右侧 <code>server</code> 端，传入参数为 <code>127.0.0.1 55566</code> ，开始阻塞等待 <code>client</code> 端连接</li>
 <li>再运行左侧 <code>client</code> 端，传入参数一致，此时右侧 <code>server</code> 端打印 <code>client</code> 端 <code>ip</code> 与 <code>port</code> ，结果为 <code>127.0.0.1:41292</code> ，可见 <code>client</code> 端程序为其套接字分配了一个随机的未被占用的端口</li>
@@ -2066,7 +2066,7 @@ hexo s
 <li><code>struct sockaddr_in serveraddr;</code> - 存储 <code>server</code> 端信息所用结构体<ul>
 <li>存储地址与端口</li>
 <li><code>sockaddr_in</code> 源码注释： <code>/* Structure describing an Internet socket address. \xA0*/</code></li>
-<li>后面暂时看不懂，手敲了一下好像有四个成员变量（ #need_to_search<br><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A/713e0cd7_Pasted_image_20231029160553.png" alt="713e0cd7_Pasted_image_20231029160553.png">)</li>
+<li>后面暂时看不懂，手敲了一下好像有四个成员变量（ #need_to_search<br><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A/713e0cd7_Pasted_image_20231029160553.png" alt="713e0cd7_Pasted_image_20231029160553.png" loading="lazy" decoding="async">)</li>
 </ul>
 </li>
 <li>地址长度和缓冲区略</li>
@@ -2181,7 +2181,7 @@ hexo s
 <p>没了</p>
 <h2>1.4 UDP回环实验测试</h2>
 <h3>1.4.1 实验效果</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A/baa655fb_Pasted_image_20231029174022.png" alt="baa655fb_Pasted_image_20231029174022.png"><br>实验效果跟tcp大差不差，只是右侧的 <code>server</code> 端的显示每一次接收到消息都会打印出地址和端口</p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A/baa655fb_Pasted_image_20231029174022.png" alt="baa655fb_Pasted_image_20231029174022.png" loading="lazy" decoding="async"><br>实验效果跟tcp大差不差，只是右侧的 <code>server</code> 端的显示每一次接收到消息都会打印出地址和端口</p>
 <h3>1.4.2 udp_client端过程</h3>
 <p>跟上面tcp的过程也差不多，主要留意几个区别的地方：</p>
 <ul>
@@ -2214,7 +2214,7 @@ hexo s
 <p><del>水一篇博客</del></p>
 <p>记录一下通信原理实验过程中的东西，后面复习方便查一些概念。</p>
 <h1>2 【第四章】信道 √</h1>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/cae98bc6_image-20231204150329617.png" alt="cae98bc6_image-20231204150329617.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/cae98bc6_image-20231204150329617.png" alt="cae98bc6_image-20231204150329617.png" loading="lazy" decoding="async"></p>
 <h2>2.1 信道分类</h2>
 <p>信道的定义：一种物理媒质，用来将来自发送设备的信号传送到接收端信道的分类：</p>
 <ul>
@@ -2224,15 +2224,15 @@ hexo s
 </ul>
 <h3>2.1.1 无线信道</h3>
 <p>电磁波在自由空间所经历的传播路径</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/fb0e6861_image-20231204154416510.png" alt="fb0e6861_image-20231204154416510.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/efa7a4ed_image-20231204154423646.png" alt="efa7a4ed_image-20231204154423646.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/ca1624db_image-20231204154457383.png" alt="ca1624db_image-20231204154457383.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/10cf8c41_image-20231204154442872.png" alt="10cf8c41_image-20231204154442872.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/b1e545e4_image-20231204154522479.png" alt="b1e545e4_image-20231204154522479.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/fb0e6861_image-20231204154416510.png" alt="fb0e6861_image-20231204154416510.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/efa7a4ed_image-20231204154423646.png" alt="efa7a4ed_image-20231204154423646.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/ca1624db_image-20231204154457383.png" alt="ca1624db_image-20231204154457383.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/10cf8c41_image-20231204154442872.png" alt="10cf8c41_image-20231204154442872.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/b1e545e4_image-20231204154522479.png" alt="b1e545e4_image-20231204154522479.png" loading="lazy" decoding="async"></p>
 <h3>2.1.2 有线信道</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/a4395b8e_image-20231204154610417.png" alt="a4395b8e_image-20231204154610417.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/a4395b8e_image-20231204154610417.png" alt="a4395b8e_image-20231204154610417.png" loading="lazy" decoding="async"></p>
 <h3>2.1.3 调制信道</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/9f0a9a78_image-20231204152704453.png" alt="9f0a9a78_image-20231204152704453.png">
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/9f0a9a78_image-20231204152704453.png" alt="9f0a9a78_image-20231204152704453.png" loading="lazy" decoding="async">
  若按照调制信道出发，信道可分为恒参信道、随参信道</p>
 <p>$$
 e_{<em>o}(t)=k(t)e</em>{_i}(t)+n(t)
@@ -2244,19 +2244,19 @@ $$</p>
 P_{e}={P(0)P(1/0)+}{P(1)P(0/1)}
 $$</p>
 <h2>2.2 噪声</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/611511c5_image-20231204154107137.png" alt="611511c5_image-20231204154107137.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/611511c5_image-20231204154107137.png" alt="611511c5_image-20231204154107137.png" loading="lazy" decoding="async"></p>
 <h2>2.3 信道容量（计算题）</h2>
 <p>信道容量的定义：无差错传输时的最大平均信息速率</p>
 <p>香农公式：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/3e2e76f6_image-20231204150426553.png" alt="3e2e76f6_image-20231204150426553.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/3e2e76f6_image-20231204150426553.png" alt="3e2e76f6_image-20231204150426553.png" loading="lazy" decoding="async"></p>
 <p>$$
 C=B\\log_{2}\\left(1+\\frac{S}{N}\\right)
 $$</p>
 <p>例题：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/f17ddd28_image-20231204154825211.png" alt="f17ddd28_image-20231204154825211.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/f17ddd28_image-20231204154825211.png" alt="f17ddd28_image-20231204154825211.png" loading="lazy" decoding="async"></p>
 <h2>2.4 作业</h2>
 <p>作业题：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/175ff59d_image-20231204160057286.png" alt="175ff59d_image-20231204160057286.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/175ff59d_image-20231204160057286.png" alt="175ff59d_image-20231204160057286.png" loading="lazy" decoding="async"></p>
 <h2>2.5 理解</h2>
 <h1>3 【第六章】数字基带传播系统</h1>
 <h2>3.1 （实验部分）基带传输的常用码型</h2>
@@ -2265,7 +2265,7 @@ $$</p>
 <p>对于给定的二进制信息：</p>
 <p><code>x = [1 1 1 1 1 0 0 1 1 0 1 0 0 1 0 0 0 0 1 0 1 0 1 1 1 0 1 1 0 0 0];</code></p>
 <p>四种基本码型图像如下：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/e35d5e71_image-20231130203426708.png" alt="e35d5e71_image-20231130203426708.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/e35d5e71_image-20231130203426708.png" alt="e35d5e71_image-20231130203426708.png" loading="lazy" decoding="async"></p>
 <p>四种码型各自的一些特点：</p>
 <ul>
 <li>单极性不归零：极性单一，有直流分量，简单常用 </li>
@@ -2289,16 +2289,16 @@ $$</p>
 <p>常用传输码型：</p>
 <ul>
 <li>$AMI$ 码 </li>
-<li>$HDB_3$ 码 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/600b29ba_image-20231204165514170.png" alt="600b29ba_image-20231204165514170.png"> <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/d7ae2ee4_image-20231204165525185.png" alt="d7ae2ee4_image-20231204165525185.png"></li>
+<li>$HDB_3$ 码 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/600b29ba_image-20231204165514170.png" alt="600b29ba_image-20231204165514170.png" loading="lazy" decoding="async"> <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/d7ae2ee4_image-20231204165525185.png" alt="d7ae2ee4_image-20231204165525185.png" loading="lazy" decoding="async"></li>
 </ul>
 <h2>3.3 消除码间串扰</h2>
 <h2>3.4 提高抗噪性能</h2>
 <h2>3.5 眼图</h2>
 <h2>3.6 改善系统性能</h2>
 <h2>3.7 作业</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/b060c643_image-20231204162139170.png" alt="b060c643_image-20231204162139170.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/b060c643_image-20231204162139170.png" alt="b060c643_image-20231204162139170.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/36d44f97_image-20231204162155779.png" alt="36d44f97_image-20231204162155779.png">
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/36d44f97_image-20231204162155779.png" alt="36d44f97_image-20231204162155779.png" loading="lazy" decoding="async">
  稳态波和交变波的功率谱叠加后的总公式：</p>
 <p>$$
 P_s(f)=P_{\\nu}(f) + P_{u}\\left(f\\right)
@@ -2315,7 +2315,7 @@ $$</p>
 P = 1/2
 $$</p>
 <p>三角脉冲所以：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/6d78d817_image-20231204163454922.png" alt="6d78d817_image-20231204163454922.png">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/6d78d817_image-20231204163454922.png" alt="6d78d817_image-20231204163454922.png" loading="lazy" decoding="async">
  $G_2$ 零码直接为 0 所以带入公式后有：</p>
 <p>$$
 \\begin{aligned}
@@ -2325,24 +2325,24 @@ P_{s}(f)&amp; =f_{\\mathrm{B}}P(1-P)\\big|G(f)\\big|^{2}+\\sum_{-\\infty}^{\\inf
 \\end{aligned}
 $$</p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/6b4e2a0b_image-20231204164424521.png" alt="6b4e2a0b_image-20231204164424521.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/6b4e2a0b_image-20231204164424521.png" alt="6b4e2a0b_image-20231204164424521.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/186367f4_image-20231204164439484.png" alt="186367f4_image-20231204164439484.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/186367f4_image-20231204164439484.png" alt="186367f4_image-20231204164439484.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/10ffdf32_image-20231204164507266.png" alt="10ffdf32_image-20231204164507266.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/10ffdf32_image-20231204164507266.png" alt="10ffdf32_image-20231204164507266.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/fd9f64fe_image-20231204164529054.png" alt="fd9f64fe_image-20231204164529054.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/fd9f64fe_image-20231204164529054.png" alt="fd9f64fe_image-20231204164529054.png" loading="lazy" decoding="async"></p>
 <h1>4 【第七章】数字调制</h1>
 <h2>4.1 $2ASK$</h2>
 <h2>4.2 $2FSK$</h2>
 <h2>4.3 $2PSK/2DPSK$</h2>
 <h2>4.4 抗噪性能，误码率</h2>
 <h2>4.5 作业</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/c19533a3_image-20231204170918484.png" alt="c19533a3_image-20231204170918484.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/c19533a3_image-20231204170918484.png" alt="c19533a3_image-20231204170918484.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/bed72c88_image-20231204170946101.png" alt="bed72c88_image-20231204170946101.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/bed72c88_image-20231204170946101.png" alt="bed72c88_image-20231204170946101.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/6416d38b_image-20231204171108879.png" alt="6416d38b_image-20231204171108879.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/6416d38b_image-20231204171108879.png" alt="6416d38b_image-20231204171108879.png" loading="lazy" decoding="async"></p>
 <hr>
 <h1>5 【第十章】信源编码</h1>
 <h2>5.1 抽样过程</h2>
@@ -2350,13 +2350,13 @@ $$</p>
 <h2>5.3 PCM编译码过程</h2>
 <h2>5.4 TDM 原理和 E1 帧结构</h2>
 <h2>5.5 作业</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/a0ca1c1d_image-20231204171154313.png" alt="a0ca1c1d_image-20231204171154313.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/a0ca1c1d_image-20231204171154313.png" alt="a0ca1c1d_image-20231204171154313.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/a5ff0c13_image-20231204171204659.png" alt="a5ff0c13_image-20231204171204659.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/a5ff0c13_image-20231204171204659.png" alt="a5ff0c13_image-20231204171204659.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/cc72c27d_image-20231204171215334.png" alt="cc72c27d_image-20231204171215334.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/cc72c27d_image-20231204171215334.png" alt="cc72c27d_image-20231204171215334.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/3d6be104_image-20231204171228666.png" alt="3d6be104_image-20231204171228666.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%E9%9A%8F%E7%AC%94/3d6be104_image-20231204171228666.png" alt="3d6be104_image-20231204171228666.png" loading="lazy" decoding="async"></p>
 <h1>6 【第十三章】同步</h1>
 <h2>6.1 载波同步</h2>
 <h2>6.2 位同步</h2>
@@ -2364,7 +2364,7 @@ $$</p>
 <h2>6.4 作业</h2>
 `,"速查：CH340记录":`<h1>1 概述</h1>
 <p>首先是数据手册：</p>
-<p>然后是各类封装：<br><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9F%E6%9F%A5%EF%BC%9ACH340%E8%AE%B0%E5%BD%95/5933bb2c_image-20240320092657061.png" alt="5933bb2c_image-20240320092657061.png"></p>
+<p>然后是各类封装：<br><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%80%9F%E6%9F%A5%EF%BC%9ACH340%E8%AE%B0%E5%BD%95/5933bb2c_image-20240320092657061.png" alt="5933bb2c_image-20240320092657061.png" loading="lazy" decoding="async"></p>
 <p>CH340 用的很多，简单来说就是一个能够将 USB 总线转换为各类串口的转换芯片。</p>
 <p>之前使用的比较多的型号是 CH340C ，能够支持 USB3.0 规范，不过占用体积有点大。公司里用 CH340E 比较多，占用体积比较小，而且能够支持 USB3.1 规范。</p>
 <h1>2 引脚</h1>
@@ -2480,7 +2480,7 @@ $$</p>
 </blockquote>
 <h2>2.2 串联谐振回路</h2>
 <h3>2.2.1 重要参数</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/58a3dc5a_image-20231205153417583.png" alt="58a3dc5a_image-20231205153417583.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/58a3dc5a_image-20231205153417583.png" alt="58a3dc5a_image-20231205153417583.png" loading="lazy" decoding="async"></p>
 <p>定义 -&gt; 电路 -&gt; $Z$ -&gt; $X$ -&gt; $\\omega_0$ -&gt; $\\rho$ -&gt; $Q$ -&gt; $\\xi$ -&gt; $N(f)$ -&gt; $B$ -&gt; $\\varphi - \\omega$</p>
 <p>串联谐振回路有如下重要参数：</p>
 <ul>
@@ -2518,7 +2518,7 @@ $$</p>
 \\xi\\approx\\mathrm{Q}<em>{0}\\cdot\\frac{2\\Delta\\omega}{\\omega</em>{0}}=\\mathrm{Q}<em>{0}\\cdot\\frac{2\\Delta\\mathrm{f}}{\\mathrm{f}</em>{0}}
 $$</p>
 <ul>
-<li>谐振曲线 $N(f)$ 描述了回路电流和输入电压频率之间的关系，$Q$ 值越大越尖锐，选择性越好，越小越宽，通带宽。$Q$ 值不同即表示损耗 $R$ 不同。 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b2d8579b_image-20231205162431583.png" alt="b2d8579b_image-20231205162431583.png"></li>
+<li>谐振曲线 $N(f)$ 描述了回路电流和输入电压频率之间的关系，$Q$ 值越大越尖锐，选择性越好，越小越宽，通带宽。$Q$ 值不同即表示损耗 $R$ 不同。 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b2d8579b_image-20231205162431583.png" alt="b2d8579b_image-20231205162431583.png" loading="lazy" decoding="async"></li>
 </ul>
 <p>$$
 N(f) = \\frac{当前回路电流}{回路谐振电流}= \\left|\\frac1{1+j\\xi}\\right|
@@ -2530,13 +2530,13 @@ $$</p>
 B=2\\Delta\\omega_{0\\cdot7}=\\frac{\\omega_0}{Q}
 $$</p>
 <ul>
-<li>相频特性曲线 $\\varphi - \\omega$ 呃，好像没怎么用到： <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f57ef7ee_image-20231205162416529.png" alt="f57ef7ee_image-20231205162416529.png"></li>
+<li>相频特性曲线 $\\varphi - \\omega$ 呃，好像没怎么用到： <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f57ef7ee_image-20231205162416529.png" alt="f57ef7ee_image-20231205162416529.png" loading="lazy" decoding="async"></li>
 </ul>
 <h3>2.2.2 能量关系</h3>
 <p>谐振时，无疑是输出功率最大的（回路电流最大）。电感和电容上存储的瞬时能量最大值相等。整个回路中的能量保持不变，在线圈和电容器之间相互转换。</p>
 <h2>2.3 并联谐振回路</h2>
 <p>定义为电感、电容和外加信号源相互并联的电路。但由于电感线圈是有一定的内阻的，为了计算方便，可以将电感内阻转化为电导，如下图所示：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a3cbfe0b_image-20231205163126930.png" alt="a3cbfe0b_image-20231205163126930.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a3cbfe0b_image-20231205163126930.png" alt="a3cbfe0b_image-20231205163126930.png" loading="lazy" decoding="async"></p>
 <h3>2.3.1 重要参数</h3>
 <ul>
 <li>谐振频率 $\\omega_0$ 高频情况下 $\\omega L &gt;&gt; R$ ，回路谐振时，电纳为零，谐振频率与电阻无关，依然为：</li>
@@ -2579,13 +2579,13 @@ $$</p>
 \\xi= \\frac{((\\text{失谐时的电抗})X)}R\\approx\\mathrm{Q}<em>{0}\\cdot\\frac{2\\Delta\\omega}{\\omega</em>{0}}=\\mathrm{Q}<em>{0}\\cdot\\frac{2\\Delta\\mathrm{f}}{\\mathrm{f}</em>{0}}
 $$</p>
 <ul>
-<li>谐振曲线 $N(f)$ 【回路端电压】在信号源电流不变时，与【频率】的关系。串联回路用电流比表示，而并联回路用电压比来表示。 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3076dde2_image-20231205204447568.png" alt="3076dde2_image-20231205204447568.png"></li>
+<li>谐振曲线 $N(f)$ 【回路端电压】在信号源电流不变时，与【频率】的关系。串联回路用电流比表示，而并联回路用电压比来表示。 <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3076dde2_image-20231205204447568.png" alt="3076dde2_image-20231205204447568.png" loading="lazy" decoding="async"></li>
 </ul>
 <p>$$
 N (f) = \\frac{当前回路端电压}{回路谐振电压}= \\left|\\frac 1{1+j\\xi}\\right|
 $$</p>
 <p>电路性质：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9a86bd96_image-20231205204509726.png" alt="9a86bd96_image-20231205204509726.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9a86bd96_image-20231205204509726.png" alt="9a86bd96_image-20231205204509726.png" loading="lazy" decoding="async"></p>
 <ul>
 <li>通频带 $B$ 与串联一致：</li>
 </ul>
@@ -2593,13 +2593,13 @@ $$</p>
 B = 2\\Delta\\omega_{0\\cdot7}=\\frac{\\omega_0}{Q}
 $$</p>
 <ul>
-<li>相频特性曲线 $\\varphi - \\omega$ （） <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/ea44e8ee_image-20231205205101994.png" alt="ea44e8ee_image-20231205205101994.png"></li>
+<li>相频特性曲线 $\\varphi - \\omega$ （） <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/ea44e8ee_image-20231205205101994.png" alt="ea44e8ee_image-20231205205101994.png" loading="lazy" decoding="async"></li>
 </ul>
 <p><strong>负载和内阻对于回路的影响</strong></p>
 <p>并联谐振回路的 $Q_L$ 与 $R_s$ 和 $R_L$ 同相变化，因此在 $R_s$ 和 $R_L$ 较大的情况，可以使用并联谐振回路，而获得较好的选择性（$Q$ 变大）</p>
 <h2>2.4 等效互换，阻抗变换</h2>
 <h3>2.4.1 电感抽头</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/7197895e_image-20231205210019269.png" alt="7197895e_image-20231205210019269.png">
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/7197895e_image-20231205210019269.png" alt="7197895e_image-20231205210019269.png" loading="lazy" decoding="async">
  接入系数 $P$：抽头点电压与端电压的比</p>
 <p>$$
 \\mathrm{P}= \\frac{V_{ab}}{V_{db}}
@@ -2616,12 +2616,12 @@ $$</p>
 I_{s}^{\\prime}=I_{s}\\cdot P
 $$</p>
 <h3>2.4.2 电容抽头</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/36776183_image-20231205210746731.png" alt="36776183_image-20231205210746731.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/36776183_image-20231205210746731.png" alt="36776183_image-20231205210746731.png" loading="lazy" decoding="async"></p>
 <p>$$
 \\text{P}=\\dfrac{1}{\\text{n}}=\\dfrac{\\text{C}_2}{\\text{C}_1}=\\dfrac{\\text{C}_2}{\\text{C}_1+\\text{C}_2}\\quad\\text{其中}\\text{C}=\\dfrac{\\text{C}_1\\text{C}_2}{\\text{C}_1+\\text{C}_2}
 $$</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c833c972_image-20231218114739134.png" alt="c833c972_image-20231218114739134.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/1b92a302_image-20231218114805292.png" alt="1b92a302_image-20231218114805292.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c833c972_image-20231218114739134.png" alt="c833c972_image-20231218114739134.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/1b92a302_image-20231218114805292.png" alt="1b92a302_image-20231218114805292.png" loading="lazy" decoding="async"></p>
 <h1>3 【第三章】高频小信号放大器</h1>
 <h2>3.1 Y 参数与等效电路</h2>
 <h2>3.2 电压增益的计算</h2>
@@ -2646,7 +2646,7 @@ $$</p>
 <li>工作在丙类/乙类状态</li>
 </ul>
 <blockquote>
-<p>关于放大器的甲/乙/丙等类工作状态，<a href="">找个时间再复习一遍吧</a>目前暂时理解为跟通角 $\\theta_c$ 有关吧。<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/90c747eb_image-20231120104057754.png" alt="90c747eb_image-20231120104057754.png"></p>
+<p>关于放大器的甲/乙/丙等类工作状态，<a href="">找个时间再复习一遍吧</a>目前暂时理解为跟通角 $\\theta_c$ 有关吧。<img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/90c747eb_image-20231120104057754.png" alt="90c747eb_image-20231120104057754.png" loading="lazy" decoding="async"></p>
 </blockquote>
 <p>感性上来理解，功率放大器简单说可以看作“能量转换器”，将供给的直流能量转换为交流能量，从而放大信号。</p>
 <p><strong>接下来会随手记录一点本章重点、题目以及个人理解：</strong></p>
@@ -2659,20 +2659,20 @@ $$</p>
 <h2>5.2 谐振功率放大器</h2>
 <h3>5.2.1 原理</h3>
 <p>牢记老师叮嘱，先上图。</p>
-<p><strong>谐振功率放大器的原理电路：</strong><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/111ae5e9_image-20231120105429448.png" alt="111ae5e9_image-20231120105429448.png">可分为四个部分：</p>
+<p><strong>谐振功率放大器的原理电路：</strong><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/111ae5e9_image-20231120105429448.png" alt="111ae5e9_image-20231120105429448.png" loading="lazy" decoding="async">可分为四个部分：</p>
 <ul>
 <li>中间晶体管：起到放大作用的有源器件 </li>
 <li>右侧谐振回路：负载 </li>
 <li>下方俩直流偏置：为晶体管提供直流能量与静态工作点 </li>
 <li>左侧高频信号：输入，提供待放大的信号</li>
 </ul>
-<p><strong>晶体管的特性曲线：</strong><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/235483f6_image-20231120105850991.png" alt="235483f6_image-20231120105850991.png">
+<p><strong>晶体管的特性曲线：</strong><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/235483f6_image-20231120105850991.png" alt="235483f6_image-20231120105850991.png" loading="lazy" decoding="async">
  左图为输入特性曲线，右图为输出特性曲线很明显是非线性的，所以用理想折线进行近似，此处 $V_{BZ}$ 就是截止偏压。由于这玩意工作在丙类状态，要求通角 $\\theta_c$ 不是要 $＜ 90°$ 嘛，所以后面通过 $V_{BB}$ 和 $V_{BZ}$ 的配合便可以控制通角的范围。具体见下图。</p>
 <p><strong>工作在谐振功率放大器中的晶体管特性曲线：</strong>
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a9d3f511_image-20231120111404241.png" alt="a9d3f511_image-20231120111404241.png">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a9d3f511_image-20231120111404241.png" alt="a9d3f511_image-20231120111404241.png" loading="lazy" decoding="async">
  中间就是晶体管的特性曲线，跟上面一样。下方是输入端的曲线，可以看到通过 $V_{BB}$ 的反向偏置，使得通角被限制在了一定的范围，可以假象一下若没有 $V_{BB}$ 的反向偏置，通角便会增大。右侧是输出端电流曲线，可以看出输出的集电极电流为尖顶余弦脉冲。尖顶余弦脉冲输入到谐振回路中，经过滤波作用，便可以输出正弦信号了。</p>
 <p><strong>晶体管各部分 V-I 关系曲线</strong>
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/733b9a8a_image-20231120113846139.png" alt="733b9a8a_image-20231120113846139.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/733b9a8a_image-20231120113846139.png" alt="733b9a8a_image-20231120113846139.png" loading="lazy" decoding="async"></p>
 <h3>5.2.2 功率与效率</h3>
 <p>谐振功率放大器的功率可以分成三个部分：</p>
 <ul>
@@ -2690,8 +2690,8 @@ $$</p>
 $$</p>
 <h3>5.2.3 折线法分析</h3>
 <p>先上图：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/e1fc0286_image-20231120154723717.png" alt="e1fc0286_image-20231120154723717.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/235483f6_image-20231120105850991.png" alt="235483f6_image-20231120105850991.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/e1fc0286_image-20231120154723717.png" alt="e1fc0286_image-20231120154723717.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/235483f6_image-20231120105850991.png" alt="235483f6_image-20231120105850991.png" loading="lazy" decoding="async"></p>
 <p>折线法分析其实主要是上面第一张图，不过出于个人因素，先记录一下之前模电就没有完全理解的第二张图。</p>
 <p>这里的输出特性曲线，实际上每一次只能挑其中一条看，之前很多时候都误解了这一点。临界线，实际上可以理解为：在很多次不同的 $e_b$ 给定的情况下，随着 $R_p$ 增长， $i_c$ 转折的点所拟合出的一条直线。另外在欠压区的这段线，其值约等于 $v_{Bmax} = -V_{BB} + V_{bm}$，也就是包括了基极偏置电压和输入电压的最大值。</p>
 <p>再说一下这第一张图，首先右上角的原型就是输出特性曲线，也就是刚刚说的给定一次 $e_b$ 的情况，左侧为输出电流和输入信号的关系，下方为 $e_c$ 和输入信号的关系。</p>
@@ -2699,8 +2699,8 @@ $$</p>
 <h3>5.2.4 各部分电压变化引起的状态变化</h3>
 <p>下面分三部分讨论一下，改变直流供给电压和输入信号的振幅会引起【工作状态】怎么样的变化。</p>
 <p>为讨论方便，再贴一下图：
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/84cb96cd_image-20231121114539528.png" alt="84cb96cd_image-20231121114539528.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a9d3f511_image-20231120111404241.png" alt="a9d3f511_image-20231120111404241.png"></p>
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/84cb96cd_image-20231121114539528.png" alt="84cb96cd_image-20231121114539528.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a9d3f511_image-20231120111404241.png" alt="a9d3f511_image-20231120111404241.png" loading="lazy" decoding="async"></p>
 <h4>5.2.4.1 改变 $V_{CC}$ 试试</h4>
 <p>由于只改变 $V_{CC}$ 其他不变，所以：</p>
 <ul>
@@ -2721,7 +2721,7 @@ i_C = g_{cr}v_{C}
 $$</p>
 <p>斜率就是饱和临界线跨导，注意跟输入特性曲线那边的跨导稍微有点区别。</p>
 <h3>5.2.5 应用电路（复合输出回路）</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/e320fa4e_image-20231121112346858.png" alt="e320fa4e_image-20231121112346858.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/e320fa4e_image-20231121112346858.png" alt="e320fa4e_image-20231121112346858.png" loading="lazy" decoding="async"></p>
 <p>原理电路中的谐振回路在复合输出回路中被叫做【中介回路】，$R_A$ 和 $C_A$ 一起看，是【辐射电阻】和【等效电容】，$L_n$ 和 $C_n$ 在回路中用作调谐，使得天线回路处于谐振状态，以获取最大的功率。</p>
 <p>从能量的角度来说，复合输出回路有两个地方有耗散功率，首先第一个就是上面讨论过的晶体管【集电极耗散功率】，其次就是中介回路中的【中介回路耗散功率】，因此实际做有用功的只是 $P_o - P_k$ 这部分了。</p>
 <p><strong>这里有几个做题里常见的参量，做一下记录：</strong></p>
@@ -2799,60 +2799,60 @@ $$</p>
 <h2>8.4 鉴频电路</h2>
 <h1>9 作业</h1>
 <h2>9.1 第二章 5</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a8a01119_image-20231204204216164.png" alt="a8a01119_image-20231204204216164.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a8a01119_image-20231204204216164.png" alt="a8a01119_image-20231204204216164.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/640a4eab_image-20231204204232192.png" alt="640a4eab_image-20231204204232192.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/640a4eab_image-20231204204232192.png" alt="640a4eab_image-20231204204232192.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a568dabe_image-20231204204243769.png" alt="a568dabe_image-20231204204243769.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a568dabe_image-20231204204243769.png" alt="a568dabe_image-20231204204243769.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c7216077_image-20231204204255664.png" alt="c7216077_image-20231204204255664.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c7216077_image-20231204204255664.png" alt="c7216077_image-20231204204255664.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/aafcc87a_image-20231204204319356.png" alt="aafcc87a_image-20231204204319356.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/aafcc87a_image-20231204204319356.png" alt="aafcc87a_image-20231204204319356.png" loading="lazy" decoding="async"></p>
 <hr>
 <h2>9.2 第三章 2</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2212ec4a_image-20231204204429856.png" alt="2212ec4a_image-20231204204429856.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/eea6ad4b_image-20231204204515826.png" alt="eea6ad4b_image-20231204204515826.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2212ec4a_image-20231204204429856.png" alt="2212ec4a_image-20231204204429856.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/eea6ad4b_image-20231204204515826.png" alt="eea6ad4b_image-20231204204515826.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b453745e_image-20231204204529547.png" alt="b453745e_image-20231204204529547.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/b453745e_image-20231204204529547.png" alt="b453745e_image-20231204204529547.png" loading="lazy" decoding="async"></p>
 <hr>
 <h2>9.3 第五章 6</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/7c7edcdf_image-20231204205509118.png" alt="7c7edcdf_image-20231204205509118.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/7c7edcdf_image-20231204205509118.png" alt="7c7edcdf_image-20231204205509118.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/25c83f84_image-20231204205449785.png" alt="25c83f84_image-20231204205449785.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/25c83f84_image-20231204205449785.png" alt="25c83f84_image-20231204205449785.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3a859053_image-20231204205535366.png" alt="3a859053_image-20231204205535366.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/3a859053_image-20231204205535366.png" alt="3a859053_image-20231204205535366.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/31bd2052_image-20231204205556239.png" alt="31bd2052_image-20231204205556239.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/31bd2052_image-20231204205556239.png" alt="31bd2052_image-20231204205556239.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/92d5a431_image-20231204205618475.png" alt="92d5a431_image-20231204205618475.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/92d5a431_image-20231204205618475.png" alt="92d5a431_image-20231204205618475.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/17c924b4_image-20231204205634194.png" alt="17c924b4_image-20231204205634194.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9932e911_image-20231204205646770.png" alt="9932e911_image-20231204205646770.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/17c924b4_image-20231204205634194.png" alt="17c924b4_image-20231204205634194.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9932e911_image-20231204205646770.png" alt="9932e911_image-20231204205646770.png" loading="lazy" decoding="async"></p>
 <hr>
 <h2>9.4 第六章 2</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2ad9afec_image-20231204205742098.png" alt="2ad9afec_image-20231204205742098.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f109362c_image-20231204211655617.png" alt="f109362c_image-20231204211655617.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/2ad9afec_image-20231204205742098.png" alt="2ad9afec_image-20231204205742098.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/f109362c_image-20231204211655617.png" alt="f109362c_image-20231204211655617.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/4e0c4543_image-20231204205820997.png" alt="4e0c4543_image-20231204205820997.png">
- <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/6e0686cb_image-20231204205837587.png" alt="6e0686cb_image-20231204205837587.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/4e0c4543_image-20231204205820997.png" alt="4e0c4543_image-20231204205820997.png" loading="lazy" decoding="async">
+ <img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/6e0686cb_image-20231204205837587.png" alt="6e0686cb_image-20231204205837587.png" loading="lazy" decoding="async"></p>
 <hr>
 <h2>9.5 第七章 6</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/27059d74_image-20231204210035406.png" alt="27059d74_image-20231204210035406.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/27059d74_image-20231204210035406.png" alt="27059d74_image-20231204210035406.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a365c6a7_image-20231204210049015.png" alt="a365c6a7_image-20231204210049015.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/a365c6a7_image-20231204210049015.png" alt="a365c6a7_image-20231204210049015.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/1c1c1381_image-20231204210057901.png" alt="1c1c1381_image-20231204210057901.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/1c1c1381_image-20231204210057901.png" alt="1c1c1381_image-20231204210057901.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8066abb5_image-20231204210106640.png" alt="8066abb5_image-20231204210106640.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/8066abb5_image-20231204210106640.png" alt="8066abb5_image-20231204210106640.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9b6fdf49_image-20231204210123520.png" alt="9b6fdf49_image-20231204210123520.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/9b6fdf49_image-20231204210123520.png" alt="9b6fdf49_image-20231204210123520.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/46e8d1cf_image-20231204210133548.png" alt="46e8d1cf_image-20231204210133548.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/46e8d1cf_image-20231204210133548.png" alt="46e8d1cf_image-20231204210133548.png" loading="lazy" decoding="async"></p>
 <hr>
 <h2>9.6 第八章 3</h2>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c22592ae_image-20231204210208353.png" alt="c22592ae_image-20231204210208353.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/c22592ae_image-20231204210208353.png" alt="c22592ae_image-20231204210208353.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/0287b2b4_image-20231204210230642.png" alt="0287b2b4_image-20231204210230642.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/0287b2b4_image-20231204210230642.png" alt="0287b2b4_image-20231204210230642.png" loading="lazy" decoding="async"></p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/24008d10_image-20231204210249348.png" alt="24008d10_image-20231204210249348.png"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Sagi-Rastar/SagiImg@main/img/%E9%AB%98%E9%A2%91%E7%94%B5%E5%AD%90%E5%A4%8D%E4%B9%A0%E9%9A%8F%E7%AC%94/24008d10_image-20231204210249348.png" alt="24008d10_image-20231204210249348.png" loading="lazy" decoding="async"></p>
 `};export{e as postBodies};
