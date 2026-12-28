@@ -1,0 +1,7 @@
+import{D as e,M as t,R as n,S as r,b as i}from"./index-CHhIGGX9.js";import{n as a,t as o}from"./ItemList-Sei9MTOP.js";var s=[{slug:`vespa-ui-tft`,name:`VESPA UI TFT`,summary:`PSoC6 + LVGL 的嵌入式 UI 工程，加板级调试（工作项目）。`,stack:`PSoC6 · LVGL · QSPI`,href:``,cover:null,status:`active`,date:`2026-11-19`,sortDate:`2026-11-19`,html:`<p>PSoC6 上跑 LVGL 的一套界面工程：屏幕走 QSPI，触摸单独一路，配套的是板级调试和产线测试。</p>
+<p>踩过的坑单独记了一篇博客（那块黑屏的 TFT），排查过程比结论长。</p>
+`},{slug:`splatoon3-record`,name:`splatoon3-record`,summary:`对战记录工具，Flutter 写的，前后端两块（flutter / web）。`,stack:`Flutter · Dart`,href:`https://github.com/Sagi-Rastar/splatoon3-record`,cover:null,status:`active`,date:`2026-11-08`,sortDate:`2026-11-08`,html:`<p>Splatoon 3 的对战记录工具：自动记录、相册管理、第三方直播工具，前后端两块（Flutter + web）。</p>
+<p>对外是公开仓库，内部逻辑一半在 flutter 端、一半在 web 端，共用同一份对战数据格式。</p>
+`},{slug:`sagidrawio`,name:`SagiDrawio`,summary:`自己用的 drawio 图形资源库，公开的那部分。`,stack:`drawio`,href:`https://github.com/Sagi-Rastar/SagiDrawio_public`,cover:null,status:`active`,date:`2025-09-14`,sortDate:`2025-09-14`,html:`<p>平时画架构图、框图攒下来的 drawio 资源，公开的那部分放这里，可以直接拿来用。</p>
+<p>私有部分留在本地库里，公开仓库只放脱敏过的形状和模板。</p>
+`}],c=e({__name:`WorksSection`,props:{slug:{}},setup(e){let c=e,l=i(()=>c.slug?s.find(e=>e.slug===c.slug)??null:null);return(e,i)=>c.slug?(t(),r(a,{key:0,item:l.value,section:`works`,label:`项目`,empty:`没有这个项目`},null,8,[`item`])):(t(),r(o,{key:1,items:n(s),section:`works`,empty:`还没有项目`},null,8,[`items`]))}});export{c as default};
